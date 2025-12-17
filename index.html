@@ -1,0 +1,60 @@
+<!-- =============================
+FILE: index.html (FINAL)
+============================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Mom ❤️</title>
+
+
+<!-- LINK CSS (must match filename exactly) -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<!-- Floating Balloons -->
+<div class="balloon b1"></div>
+<div class="balloon b2"></div>
+<div class="balloon b3"></div>
+<div class="balloon b4"></div>
+<div class="balloon b5"></div>
+
+
+<!-- Main Card -->
+<div class="card">
+<div class="heart">❤️</div>
+
+
+<h1>Happy Birthday Mom</h1>
+<h2>You are my world 🌸</h2>
+
+
+<p>
+Wishing the most wonderful mom the best birthday ever! Cheers to another trip around the sun!
+</p>
+
+
+<button id="btn">Click for a Surprise 🎁</button>
+
+
+<div class="message" id="msg">
+💖 Dear Mom, may your life be filled with joy, health,
+peace and endless happiness. <br>
+
+</div>
+</div>
+
+
+<!-- JavaScript -->
+<script>
+document.getElementById("btn").addEventListener("click", function () {
+document.getElementById("msg").classList.toggle("show");
+});
+</script>
+
+
+</body>
+</html>
